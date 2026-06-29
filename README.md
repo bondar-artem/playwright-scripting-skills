@@ -71,4 +71,4 @@ Once installed, Claude Code activates a skill automatically when your request ma
 
 ## License
 
-[MIT](./LICENSE) © Artem Bondar / [bondaracademy](https://www.bondaracademy.com)
+[MIT](./LICENSE) © Artem Bondar / [bondaracademy](https://bondaracademy.com)
